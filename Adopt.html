@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adoption Form - Rafeeq</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="site-header">
+    <h1 class="brand">Rafeeq</h1>
+    <p class="tagline">Pet Adoption</p>
+  </div>
+
+  <div class="nav-bar">
+    <a class="nav" href="index.html">Home</a>
+    <a class="nav" href="pets.html">Pets</a>
+    <a class="nav" href="pet-details.html">Pet Details</a>
+    <a class="nav" href="adopt.html">Adopt</a>
+    <a class="nav" href="about.html">About</a>
+  </div>
+
+    <main>
+
+        <h2>Pet Adoption Application</h2>
+
+        <p>
+            Interested in adopting a pet?
+            Please fill out the form below.
+        </p>
+
+        <form action="#" method="post">
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname"
+                   name="fullname" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email"
+                   name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone"
+                   name="phone" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age"
+                   name="age" min="18" required>
+
+            <label for="city">City:</label>
+            <input type="text" id="city"
+                   name="city" required>
+
+            <label for="pet">Which pet do you want to adopt?</label>
+            <select id="pet" name="pet" required>
+                <option value="">Select a pet</option>
+                <option value="cat">Cat</option>
+                <option value="dog">Dog</option>
+                <option value="rabbit">Rabbit</option>
+            </select>
+
+            <label for="home">What type of home do you live in?</label>
+            <select id="home" name="home" required>
+                <option value="">Select your home type</option>
+                <option value="apartment">Apartment</option>
+                <option value="house">House</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="experience">
+                Have you owned a pet before?
+            </label>
+
+            <select id="experience" name="experience" required>
+                <option value="">Select an answer</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <label for="reason">
+                Why do you want to adopt this pet?
+            </label>
+
+            <textarea id="reason" name="reason"
+                      rows="5" required></textarea>
+
+            <label>
+                <input type="checkbox" name="agreement" required>
+                I agree to take responsibility for the pet
+                and provide proper care.
+            </label>
+
+            <button type="submit">
+                Submit Application
+            </button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>2026 Rafeeq - Pet Adoption</p>
+    </footer>
+
+</body>
+</html>
